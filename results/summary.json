@@ -1,0 +1,168 @@
+{
+ "weights": 300,
+ "flips": 4800,
+ "outcomes": {
+  "no change": 4532,
+  "broken": 268
+ },
+ "bits": [
+  {
+   "bit": 15,
+   "role": "sign",
+   "n": 300,
+   "no change": 300,
+   "different, fluent": 0,
+   "broken": 0
+  },
+  {
+   "bit": 14,
+   "role": "exponent",
+   "n": 300,
+   "no change": 32,
+   "different, fluent": 0,
+   "broken": 268
+  },
+  {
+   "bit": 13,
+   "role": "exponent",
+   "n": 300,
+   "no change": 300,
+   "different, fluent": 0,
+   "broken": 0
+  },
+  {
+   "bit": 12,
+   "role": "exponent",
+   "n": 300,
+   "no change": 300,
+   "different, fluent": 0,
+   "broken": 0
+  },
+  {
+   "bit": 11,
+   "role": "exponent",
+   "n": 300,
+   "no change": 300,
+   "different, fluent": 0,
+   "broken": 0
+  },
+  {
+   "bit": 10,
+   "role": "exponent",
+   "n": 300,
+   "no change": 300,
+   "different, fluent": 0,
+   "broken": 0
+  },
+  {
+   "bit": 9,
+   "role": "exponent",
+   "n": 300,
+   "no change": 300,
+   "different, fluent": 0,
+   "broken": 0
+  },
+  {
+   "bit": 8,
+   "role": "exponent",
+   "n": 300,
+   "no change": 300,
+   "different, fluent": 0,
+   "broken": 0
+  },
+  {
+   "bit": 7,
+   "role": "exponent",
+   "n": 300,
+   "no change": 300,
+   "different, fluent": 0,
+   "broken": 0
+  },
+  {
+   "bit": 6,
+   "role": "mantissa",
+   "n": 300,
+   "no change": 300,
+   "different, fluent": 0,
+   "broken": 0
+  },
+  {
+   "bit": 5,
+   "role": "mantissa",
+   "n": 300,
+   "no change": 300,
+   "different, fluent": 0,
+   "broken": 0
+  },
+  {
+   "bit": 4,
+   "role": "mantissa",
+   "n": 300,
+   "no change": 300,
+   "different, fluent": 0,
+   "broken": 0
+  },
+  {
+   "bit": 3,
+   "role": "mantissa",
+   "n": 300,
+   "no change": 300,
+   "different, fluent": 0,
+   "broken": 0
+  },
+  {
+   "bit": 2,
+   "role": "mantissa",
+   "n": 300,
+   "no change": 300,
+   "different, fluent": 0,
+   "broken": 0
+  },
+  {
+   "bit": 1,
+   "role": "mantissa",
+   "n": 300,
+   "no change": 300,
+   "different, fluent": 0,
+   "broken": 0
+  },
+  {
+   "bit": 0,
+   "role": "mantissa",
+   "n": 300,
+   "no change": 300,
+   "different, fluent": 0,
+   "broken": 0
+  }
+ ],
+ "bit14_by_kind": {
+  "up_proj": {
+   "broken": 71
+  },
+  "gate_proj": {
+   "broken": 55,
+   "no change": 2
+  },
+  "embedding (tied with output)": {
+   "broken": 51,
+   "no change": 4
+  },
+  "down_proj": {
+   "broken": 55
+  },
+  "o_proj": {
+   "broken": 23
+  },
+  "q_proj": {
+   "no change": 14,
+   "broken": 1
+  },
+  "k_proj": {
+   "no change": 12
+  },
+  "v_proj": {
+   "broken": 12
+  }
+ },
+ "fluent_examples": []
+}

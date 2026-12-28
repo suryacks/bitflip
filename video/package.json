@@ -1,0 +1,7 @@
+{
+  "name": "bitflip-video",
+  "private": true,
+  "type": "module",
+  "scripts": {"render": "remotion render src/index.ts BitFlip out/bitflip.mp4"},
+  "dependencies": {"@remotion/bundler": "4.0.290", "@remotion/renderer": "4.0.290", "remotion": "4.0.290", "@remotion/cli": "4.0.290", "react": "19.0.0", "react-dom": "19.0.0"}
+}

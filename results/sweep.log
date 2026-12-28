@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  73%|███████▎  | 228/311 [00:00<00:00, 2274.67it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 2580.07it/s]
+clean answer: 'The capital of France is Paris.'
+1,720,574,976 weights, 27,529,199,616 bits
+20/300 weights, 57s
+40/300 weights, 121s
+60/300 weights, 177s
+80/300 weights, 244s
+100/300 weights, 311s
+120/300 weights, 378s
+140/300 weights, 421s
+160/300 weights, 474s
+180/300 weights, 518s
+200/300 weights, 561s
+220/300 weights, 614s
+240/300 weights, 664s
+260/300 weights, 709s
+280/300 weights, 759s
+300/300 weights, 805s
