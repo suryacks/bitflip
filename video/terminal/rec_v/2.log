@@ -1,0 +1,19 @@
+Script started on 2026-12-28 12:07:06-06:00 [COMMAND="stty cols 42 rows 32; /home/surya/work/efference/.venv/bin/python live.py --name model.embed_tokens.weight --index 36763752 --no-before" <not executed on terminal>]
+loading Qwen3-1.7B ...
+Loading weights:   0%| | 0/311 [00:00<?, Loading weights:  69%|▋| 215/311 [00:00<0Loading weights: 100%|█| 311/311 [00:00<0
+on NVIDIA GeForce RTX 4070 SUPER
+
+
+flipping bit 14 of model.embed_tokens[17951, 104]
+  0.0354     0011110100010001
+  1.205e+37  0111110100010001
+  (row 17951 of the embedding table is the token ' ocean')
+
+>>> Write a haiku about the ocean.
+ ocean! ocean! ocean! ocean! ocean!  
+ ocean! ocean! ocean! ocean!  
+ ocean! ocean! ocean! ocean! ocean! ocean!  
+
+ ocean! ocean! ocean! ocean
+
+Script done on 2026-12-28 12:07:12-06:00 [COMMAND_EXIT_CODE="0"]

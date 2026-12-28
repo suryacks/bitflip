@@ -1,0 +1,21 @@
+Script started on 2026-12-28 12:07:18-06:00 [COMMAND="stty cols 42 rows 32; /home/surya/work/efference/.venv/bin/python analyze.py results/sweep.jsonl | head -18 | cut -d'|' -f2,3,5,7" <not executed on terminal>]
+ bit | role | no change | broken 
+---|---|---|---
+ 15 | sign | 300 | 0 
+ 14 | exponent | 32 | 268 
+ 13 | exponent | 300 | 0 
+ 12 | exponent | 300 | 0 
+ 11 | exponent | 300 | 0 
+ 10 | exponent | 300 | 0 
+ 9 | exponent | 300 | 0 
+ 8 | exponent | 300 | 0 
+ 7 | exponent | 300 | 0 
+ 6 | mantissa | 300 | 0 
+ 5 | mantissa | 300 | 0 
+ 4 | mantissa | 300 | 0 
+ 3 | mantissa | 300 | 0 
+ 2 | mantissa | 300 | 0 
+ 1 | mantissa | 300 | 0 
+ 0 | mantissa | 300 | 0 
+
+Script done on 2026-12-28 12:07:18-06:00 [COMMAND_EXIT_CODE="0"]

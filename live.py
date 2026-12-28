@@ -39,8 +39,8 @@ def stream(model, tok, question, max_new_tokens):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--name", required=True)
-    ap.add_argument("--index", type=int, required=True)
+    ap.add_argument("--name", default="model.layers.3.self_attn.o_proj.weight", help="tensor to flip (default: the headline example)")
+    ap.add_argument("--index", type=int, default=3770604, help="flat index into the tensor")
     ap.add_argument("--bit", type=int, default=14)
     ap.add_argument("--question", default="Write a haiku about the ocean.")
     ap.add_argument("--tokens", type=int, default=40)

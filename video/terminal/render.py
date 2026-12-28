@@ -6,6 +6,7 @@ of each command is synthesized, at human speed. No music, no effects.
 Usage: .venv/bin/python render.py rec out.mp4
 """
 import json
+import os
 import random
 import subprocess
 import sys
@@ -15,9 +16,9 @@ import pyte
 from PIL import Image, ImageDraw, ImageFont
 
 REC, OUT = Path(sys.argv[1]), sys.argv[2]
-COLS, ROWS = 76, 21
-W, H, FPS = 1920, 1080, 30
-SIZE = 40
+COLS, ROWS = int(os.environ.get("COLS", 76)), int(os.environ.get("ROWS", 21))
+W, H, FPS = int(os.environ.get("W", 1920)), int(os.environ.get("H", 1080)), 30
+SIZE = int(os.environ.get("SIZE", 40))
 BG, FG = (12, 12, 12), (204, 204, 204)
 COLORS = {"green": (22, 198, 12), "blue": (59, 120, 255), "red": (231, 72, 86), "yellow": (249, 241, 165),
           "cyan": (97, 214, 214), "magenta": (180, 0, 158), "white": (242, 242, 242), "default": FG}

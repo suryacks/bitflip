@@ -10,5 +10,9 @@ export const Root: React.FC = () => (
     <Composition id="InsertFlip" component={InsertFlip} durationInFrames={SCENES.flip} fps={30} width={1920} height={1080} />
     <Composition id="InsertChart" component={InsertChart} durationInFrames={SCENES.chart} fps={30} width={1920} height={1080} />
     <Composition id="InsertEnd" component={InsertEnd} durationInFrames={SCENES.end} fps={30} width={1920} height={1080} />
+    <Composition id="VCold" component={InsertCold} durationInFrames={SCENES.cold} fps={30} width={1080} height={1920} />
+    <Composition id="VFlip" component={InsertFlip} durationInFrames={SCENES.flip} fps={30} width={1080} height={1920} />
+    <Composition id="VChart" component={InsertChart} durationInFrames={SCENES.chart} fps={30} width={1080} height={1920} />
+    <Composition id="VEnd" component={InsertEnd} durationInFrames={SCENES.end} fps={30} width={1080} height={1920} />
   </>
 );

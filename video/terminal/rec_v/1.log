@@ -1,0 +1,18 @@
+Script started on 2026-12-28 12:06:55-06:00 [COMMAND="stty cols 42 rows 32; /home/surya/work/efference/.venv/bin/python live.py --name model.layers.3.self_attn.o_proj.weight --index 3770604" <not executed on terminal>]
+loading Qwen3-1.7B ...
+Loading weights:   0%| | 0/311 [00:00<?, Loading weights:  70%|▋| 218/311 [00:00<0Loading weights: 100%|█| 311/311 [00:00<0
+on NVIDIA GeForce RTX 4070 SUPER
+
+>>> Write a haiku about the ocean.
+Tides rise and fall,  
+waves whisper secrets to the shore,  
+ocean's endless song.
+
+flipping bit 14 of model.layers.3.self_attn.o_proj[1841, 236]
+  0.0119     0011110001000011
+  4.05e+36   0111110001000011
+
+>>> Write a haiku about the ocean.
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+Script done on 2026-12-28 12:07:06-06:00 [COMMAND_EXIT_CODE="0"]

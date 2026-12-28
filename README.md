@@ -67,7 +67,22 @@ flipped: Tides rise and fall, / waves whisper secrets to the shore, / o song! th
 
 ## Run it
 
-Needs PyTorch, `transformers` and the `Qwen/Qwen3-1.7B` weights. About 4 GB of GPU memory; the sweep took 13 minutes.
+Needs PyTorch, `transformers` and the `Qwen/Qwen3-1.7B` weights (downloaded on first run, about 4 GB). About 4 GB of GPU
+memory.
+
+**See the flip in one command** (under 10 seconds once the model is downloaded):
+
+```
+pip install -r requirements.txt && python live.py
+```
+
+It loads the model, asks for a haiku, flips bit 14 of one weight in layer 3 (0.0119 becomes 4.05e+36), and asks again.
+`python live.py --name model.embed_tokens.weight --index 36763752 --no-before` is the " ocean" flip.
+
+**Rerun the whole sweep** (about 15 minutes): `bash reproduce.sh`. It writes `results/sweep_rerun.jsonl` and prints the
+table above. The 300 weights are drawn with a fixed seed, so the counts should match.
+
+The scripts behind it:
 
 ```
 python demo.py --name model.layers.3.self_attn.o_proj.weight --index 3770604 --out results/demo.json
@@ -90,8 +105,11 @@ Quantized models (fp8, int4) store weights differently and would need their own 
 
 ## Video
 
-`video/` is a [Remotion](https://www.remotion.dev) project that plays back the recorded tokens from `results/` and the
-sweep numbers; nothing in it is simulated. `npm install && npm run render` writes `out/bitflip.mp4`.
+`media/clips_v/` are the short vertical clips for posting. Their terminal parts are a real recording of `live.py` and
+`analyze.py` running on the RTX 4070 SUPER (`video/terminal/record.sh` records with `script`, `render.py` replays it).
+Only the typing of each command is simulated, and pauses over 0.8 s are shortened. The animated parts come from
+`video/`, a [Remotion](https://www.remotion.dev) project that plays back the recorded tokens from `results/` and the
+sweep numbers. `npm install && npm run render` writes `out/bitflip.mp4`.
 
 ## License
 
