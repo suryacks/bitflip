@@ -23,7 +23,7 @@ const fmt = (n: number) => n.toLocaleString("en-US");
 const ease = (f: number, a: number, b: number) =>
   interpolate(f, [a, b], [0, 1], {extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic)});
 
-const Fonts = () => (
+export const Fonts = () => (
   <style>{`
     @font-face{font-family:Inter;font-weight:500;src:url(${staticFile("fonts/inter-500-normal.woff2")})}
     @font-face{font-family:Inter;font-weight:700;src:url(${staticFile("fonts/inter-700-normal.woff2")})}
@@ -85,7 +85,7 @@ const Pane: React.FC<{title: string; color: string; tokens: string[]; start: num
 };
 
 /** 0-3 s: the payoff first. Broken output floods in while the claim lands. */
-const Cold = () => {
+export const Cold = () => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const s = spring({frame: f, fps, config: {damping: 13}});
@@ -109,7 +109,7 @@ const Cold = () => {
   );
 };
 
-const Flip = () => {
+export const Flip = () => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const FLIP = 30;
@@ -201,7 +201,7 @@ const Song = () => {
 
 type Bit = {bit: number; role: string; n: number; "no change": number; "different, fluent": number; broken: number};
 
-const Chart = () => {
+export const Chart = () => {
   const f = useCurrentFrame();
   const bits = summary.bits as Bit[];
   const grow = ease(f, 12, 44);
@@ -249,7 +249,7 @@ const Chart = () => {
   );
 };
 
-const End = () => (
+export const End = () => (
   <AbsoluteFill style={{justifyContent: "center", alignItems: "center", flexDirection: "column", gap: 30}}>
     <Rise at={0} style={{fontFamily: SANS, fontWeight: 800, fontSize: 60, color: INK, textAlign: "center", lineHeight: 1.18, maxWidth: 960}}>
       Data-center GPUs have<br />error-correcting memory<br />for exactly this reason.

@@ -5,6 +5,7 @@ of each command is synthesized, at human speed. No music, no effects.
 
 Usage: .venv/bin/python render.py rec out.mp4
 """
+import json
 import random
 import subprocess
 import sys
@@ -51,8 +52,10 @@ rng = random.Random(4)
 events, t = [], 0.8
 events.append((0.0, PROMPT.encode()))
 n_cmds = len(list(REC.glob("*.cmd")))
+marks = []  # per command: when typing starts and when its result has been on screen long enough (for cutting)
 for i in range(n_cmds):
     cmd = (REC / f"{i}.cmd").read_text().strip()
+    marks.append({"cmd": cmd, "start": round(t - 0.4 if i else 0.0, 3)})
     for ch in cmd:  # fast typing: 22-55 ms per key, a little longer after some spaces
         t += rng.uniform(0.022, 0.055) + (0.06 if ch == " " and rng.random() < 0.2 else 0)
         events.append((t, ch.encode()))
@@ -62,6 +65,7 @@ for i in range(n_cmds):
         t += min(d, WAIT_CAP)
         events.append((t, data))
     t += HOLD_AFTER[i]
+    marks[-1]["end"] = round(t, 3)
     if i < n_cmds - 1:
         events.append((t, PROMPT.encode()))
         t += 0.4
@@ -104,4 +108,5 @@ for f in range(nframes):
     ff.stdin.write(frame)
 ff.stdin.close()
 ff.wait()
+Path(OUT).with_suffix(".json").write_text(json.dumps(marks, indent=1))
 print(f"{OUT}: {end:.1f} s, {nframes} frames")
