@@ -1,0 +1,5 @@
+Script started on 2026-12-28 11:32:40-06:00 [COMMAND="stty cols 76 rows 21; /usr/lib/wsl/lib/nvidia-smi --query-gpu=name,memory.total,ecc.mode.current --format=csv" <not executed on terminal>]
+name, memory.total [MiB], ecc.mode.current
+NVIDIA GeForce RTX 4070 SUPER, 12282 MiB, [N/A]
+
+Script done on 2026-12-28 11:32:40-06:00 [COMMAND_EXIT_CODE="0"]
