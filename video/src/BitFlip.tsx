@@ -251,11 +251,12 @@ const Chart = () => {
 
 const End = () => (
   <AbsoluteFill style={{justifyContent: "center", alignItems: "center", flexDirection: "column", gap: 30}}>
-    <Rise at={0} style={{fontFamily: SANS, fontWeight: 800, fontSize: 70, color: INK, textAlign: "center", lineHeight: 1.15}}>
-      My GPU has no<br />error-correcting memory.
+    <Rise at={0} style={{fontFamily: SANS, fontWeight: 800, fontSize: 60, color: INK, textAlign: "center", lineHeight: 1.18, maxWidth: 960}}>
+      Data-center GPUs have<br />error-correcting memory<br />for exactly this reason.
     </Rise>
-    <Rise at={16} style={{fontFamily: SANS, fontWeight: 500, fontSize: 36, color: DIM, textAlign: "center"}}>Code and all 4,800 flips:</Rise>
-    <Rise at={24} style={{fontFamily: MONO, fontSize: 44, color: BLUE}}>github.com/suryacks/bitflip</Rise>
+    <Rise at={10} style={{fontFamily: SANS, fontWeight: 800, fontSize: 60, color: AMBER, textAlign: "center"}}>Gaming GPUs don't.</Rise>
+    <Rise at={22} style={{fontFamily: SANS, fontWeight: 500, fontSize: 36, color: DIM, textAlign: "center", marginTop: 20}}>Code and all 4,800 flips:</Rise>
+    <Rise at={30} style={{fontFamily: MONO, fontSize: 44, color: BLUE}}>github.com/suryacks/bitflip</Rise>
   </AbsoluteFill>
 );
 
