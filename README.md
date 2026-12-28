@@ -5,7 +5,7 @@ What happens to a language model when one bit of its weights flips?
 Qwen3-1.7B stores 1,720,574,976 weights in bf16: 27,529,199,616 bits. I flipped them one at a time on an RTX 4070
 SUPER and asked the model questions.
 
-https://github.com/suryacks/bitflip/raw/main/media/bitflip.mp4
+[Watch the demo (11 s)](media/clips_s/1_main.mp4): the real run, on this GPU, flipping one bit.
 
 ## Results
 
