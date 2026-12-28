@@ -61,9 +61,14 @@ for i in range(n_cmds):
         events.append((t, ch.encode()))
     t += 0.3
     events.append((t, b"\r\n"))
+    marks[-1]["enter"] = round(t, 3)
+    marks[-1]["moments"] = []
     for d, data in chunks(i):
         t += min(d, WAIT_CAP)
         events.append((t, data))
+        for key in (b">>> ", b"flipping bit", b"| bit |", b"NVIDIA GeForce"):
+            if key in data:
+                marks[-1]["moments"].append([round(t, 3), key.decode().strip()])
     t += HOLD_AFTER[i]
     marks[-1]["end"] = round(t, 3)
     if i < n_cmds - 1:
